@@ -36,6 +36,7 @@ function App() {
           <Login darkMode={darkMode} setDarkMode={setDarkMode} />
           }
       />
+        <Route path="/prashikshan" element={<Login />} />
         <Route
           path="/register"
           element={
