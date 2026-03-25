@@ -1,0 +1,567 @@
+/* ---------- Global ---------- */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f1f3f6;
+}
+
+/* ---------- Header ---------- */
+.header {
+  background-color: #1f2937;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h2 {
+  margin: 0;
+}
+
+/* ---------- Buttons ---------- */
+.apply-btn,
+.approve-btn,
+.reject-btn,
+.logout-btn {
+  padding: 8px 14px;
+  margin-right: 8px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.apply-btn {
+  background-color: #2563eb;
+  color: white;
+}
+
+.apply-btn:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+
+.approve-btn {
+  background-color: #16a34a;
+  color: white;
+}
+
+.reject-btn {
+  background-color: #dc2626;
+  color: white;
+}
+
+.logout-btn {
+  background-color: #7f1d1d;
+  color: white;
+}
+
+.approve-btn:hover,
+.reject-btn:hover,
+.logout-btn:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+
+/* ---------- Layout ---------- */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 25px;
+}
+
+/* ---------- Card ---------- */
+.card {
+  background: #ffffff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+/* ---------- Status Badge ---------- */
+.status {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.status.applied {
+  background-color: #dbeafe;
+  color: #2563eb;
+}
+
+.status.approved {
+  background-color: #dcfce7;
+  color: #16a34a;
+}
+
+.status.rejected {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+
+/* ---------- Login ---------- */
+.login-box {
+  width: 340px;
+  background: white;
+  padding: 25px;
+  margin: 120px auto;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.login-box h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+/* ---------- Auth Background ---------- */
+.auth-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ---------- Auth Container ---------- */
+.auth-container {
+  width: 380px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+/* ---------- Project Title ---------- */
+.project-title {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #1e3a8a;
+  margin-bottom: 5px;
+}
+
+.project-subtitle {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+/* ---------- Auth Inputs ---------- */
+.auth-container input,
+.auth-container select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* ---------- Auth Button ---------- */
+.auth-btn {
+  width: 100%;
+  background-color: #2563eb;
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.auth-btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* ---------- Auth Link ---------- */
+.auth-link {
+  color: #2563eb;
+  font-weight: 600;
+  cursor: pointer;
+}
+/* ======= GLOBAL HEADER ======= */
+.app-header {
+  background-color: #b91c1c; /* dark red */
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 900;
+  letter-spacing: 3px;
+}
+
+/* optional subtitle */
+.app-header span {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* dashboard content spacing */
+.dashboard-content {
+  padding: 25px;
+}
+.status {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+  margin-top: 8px;
+  text-transform: capitalize;
+}
+
+.status.applied {
+  background-color: #facc15;
+  color: #92400e;
+}
+
+.status.approved {
+  background-color: #22c55e;
+  color: #14532d;
+}
+
+.status.rejected {
+  background-color: #ef4444;
+  color: #7f1d1d;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dashboard-content {
+  animation: fadeIn 0.4s ease-in;
+}
+/* ===== GLOBAL ===== */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== HEADER ===== */
+.app-header {
+  background: linear-gradient(90deg, rgb(20, 20, 201), rgb(18, 99, 165));
+  color: white;
+  padding: 16px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 26px;
+  letter-spacing: 2px;
+}
+
+.app-header p {
+  margin: 0;
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+.logout-btn {
+  background: #ef4444;
+  border: none;
+  padding: 8px 16px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* ===== BACKGROUND ===== */
+.page-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, skyblue, rgb(28, 137, 206));
+}
+
+/* ===== LOGIN / REGISTER CARD ===== */
+.auth-card {
+  width: 380px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  margin: 80px auto;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+.auth-card h2 {
+  margin-bottom: 20px;
+  color: #1e3a8a;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+}
+
+.primary-btn {
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.primary-btn:hover {
+  background: #1e40af;
+}
+
+.auth-card span {
+  color: #2563eb;
+  cursor: pointer;
+  font-weight: 600;
+}
+.auth-card select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  background: white;
+}
+.status.applied {
+  background: #fde68a;
+  color: #92400e;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+.status.approved {
+  background: #86efac;
+  color: #14532d;
+}
+
+.status.rejected {
+  background: #fca5a5;
+  color: #7f1d1d;
+}
+/* ===== PROFILE PAGE ===== */
+
+.profile-card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  max-width: 1000px;
+  margin: auto;
+}
+
+.profile-title {
+  margin-bottom: 25px;
+  font-size: 26px;
+  color: #1e3a8a;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.profile-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-group.full {
+  grid-column: span 2;
+}
+
+.profile-group label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #374151;
+}
+
+.profile-group input,
+.profile-group textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 15px;
+}
+
+.profile-group textarea {
+  resize: none;
+  height: 90px;
+}
+
+.profile-group input:focus,
+.profile-group textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.save-btn {
+  margin-top: 25px;
+  padding: 12px 20px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.save-btn:hover {
+  background: #1d4ed8;
+}
+/* ===== DARK MODE ===== */
+
+body.dark {
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+/* Cards */
+body.dark .card,
+body.dark .profile-card {
+  background: #1e293b;
+  color: #e5e7eb;
+}
+
+/* Inputs */
+body.dark input,
+body.dark textarea {
+  background: #0f172a;
+  color: #e5e7eb;
+  border: 1px solid #334155;
+}
+
+/* Header */
+body.dark .header {
+  background: linear-gradient(90deg, #020617, #1e293b);
+}
+
+/* Buttons */
+body.dark .apply-btn,
+body.dark .save-btn {
+  background: #2563eb;
+}
+
+/* Theme button */
+.theme-btn {
+  margin-right: 10px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+/* ===== DASHBOARD LAYOUT ===== */
+
+.dashboard-content {
+  padding: 30px;
+  background: #f1f5f9;
+  min-height: 100vh;
+}
+
+/* ===== PROFILE BUTTON ===== */
+
+.profile-btn {
+  background: #0f172a;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  margin-bottom: 25px;
+  cursor: pointer;
+}
+
+.profile-btn:hover {
+  background: #020617;
+}
+
+/* ===== INTERNSHIP CARD ===== */
+
+.internship-card {
+  background: white;
+  border-radius: 14px;
+  padding: 20px 24px;
+  margin-bottom: 22px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.internship-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 35px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== TEXT ===== */
+
+.internship-title {
+  font-size: 22px;
+  color: #1e3a8a;
+  margin-bottom: 8px;
+}
+
+.internship-desc {
+  color: #334155;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.internship-card p {
+  margin: 6px 0;
+  color: #475569;
+}
+
+/* ===== APPLY BUTTON ===== */
+
+.apply-btn {
+  margin-top: 14px;
+  background: linear-gradient(90deg, #2563eb, #1d4ed8);
+  color: white;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.apply-btn:hover {
+  background: linear-gradient(90deg, #1d4ed8, #1e40af);
+}
+
+
