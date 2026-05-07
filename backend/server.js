@@ -34,5 +34,6 @@ app.get("/", (req, res) => {
 /* SERVER */
 const PORT = process.env.PORT || 5000;
 
-app.listen(PORT, () => {console.log(`🚀 gServer Started on port ${PORT}`);
+app.listen(PORT, () => {
+  console.log(`🚀 gServer Started on port ${PORT}`);
 });
