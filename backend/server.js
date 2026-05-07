@@ -28,7 +28,7 @@ app.use("/api/student", require("./routes/studentRoutes"));
 
 /* TEST ROUTE */
 app.get("/", (req, res) => {
-  res.send("Prashikshan Backend Running 🚀");
+  res.json({message: "Prashikshan Backend Running 🚀"});
 });
 
 /* SERVER */
